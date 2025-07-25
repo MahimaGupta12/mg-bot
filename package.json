@@ -1,0 +1,38 @@
+{
+  "name": "mg-bot",
+  "version": "0.1.0",
+  "private": true,
+  "author": "Mahima Gupta",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^1.2.22",
+    "@clerk/nextjs": "^5.7.5",
+    "@google/generative-ai": "^0.14.0",
+    "@nanostores/react": "github:ai/react",
+    "@types/mongoose": "^5.11.97",
+    "ai": "^3.2.16",
+    "antd": "^5.19.0",
+    "lucide-react": "^0.399.0",
+    "mongoose": "^8.16.4",
+    "next": "^14.2.30",
+    "react": "^18",
+    "react-dom": "^18",
+    "react-markdown": "^9.0.1",
+    "react-share": "^5.1.0",
+    "ts-mongoose": "^0.0.1",
+    "zustand": "^4.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}
